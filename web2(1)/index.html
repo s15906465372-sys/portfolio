@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yang Dingqiang — Spring Private Portrait Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="hero" id="hero">
+      <header class="hero__top" aria-label="Site header">
+        <a class="hero__brand" href="#hero">SUNSHITING®</a>
+        <button type="button" class="hero__menu" aria-label="Open menu">MENU</button>
+      </header>
+
+      <main class="hero__main">
+        <div class="hero__head-row">
+          <div class="hero__accent" aria-hidden="true"></div>
+          <div class="hero__headlines">
+            <h1 class="hero__line">
+              <span class="hero__mask"><span class="hero__text">YANG DINGQIANG</span></span>
+            </h1>
+            <h1 class="hero__line">
+              <span class="hero__mask"><span class="hero__text">SPRING PRIVATE</span></span>
+            </h1>
+            <h1 class="hero__line">
+              <span class="hero__mask"><span class="hero__text">PORTRAIT COLLECTION</span></span>
+            </h1>
+          </div>
+        </div>
+      </main>
+
+      <footer class="hero__bottom">
+        <div class="hero__social">
+          <a class="hero__social-card" href="#" aria-label="YANG DINGQIANG — profile and bio">
+            <div class="hero__social-row">
+              <img
+                class="hero__social-img"
+                src="./assets/hero-social.png"
+                alt=""
+                width="32"
+                height="32"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="hero__social-title">
+                <span class="hero__social-name">YANG DINGQIANG</span>
+                <span class="hero__social-role">PHOTOGRAPHER</span>
+              </span>
+            </div>
+            <div class="hero__social-expand">
+              <div class="hero__social-expand-inner">
+                <div class="hero__social-panel hero__social-panel--bio">
+                  <p class="hero__social-bio">
+                    I create clean, timeless photography and video that tell stories through light and motion.
+                  </p>
+                </div>
+                <div class="hero__social-panel hero__social-panel--cta" aria-hidden="true">
+                  <span class="hero__social-cta">WORK WITH ME</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <a href="#work" class="hero__scroll" aria-label="Scroll to work">↓</a>
+        <span class="hero__copy">©2026</span>
+      </footer>
+
+      <!-- Hero: trail of single images (move → new spot, previous fades out) -->
+      <div class="spray" aria-hidden="true"></div>
+    </div>
+
+    <section class="work" id="work" aria-labelledby="work-heading">
+      <div class="work__inner">
+        <div class="work__main">
+          <h2 class="work__heading" id="work-heading">Work</h2>
+          <ul class="work__list">
+            <li class="work__item" data-work-img="./assets/work-01-thumb.jpg">
+              <a
+                class="work__row"
+                href="#"
+                data-case-part1="./assets/work-01-part1.png"
+                data-case-part2="./assets/work-01-part2.png"
+                data-case-part3="./assets/work-01-part3.png"
+                data-case-alt="秀酷 APP 案例展示"
+              >
+                <span class="work__num">01<span class="work__slash">/</span></span>
+                <span class="work__label">Editorial</span>
+                <span class="work__arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li class="work__item" data-work-img="https://picsum.photos/seed/work-02/1600/900">
+              <a class="work__row" href="#">
+                <span class="work__num">02<span class="work__slash">/</span></span>
+                <span class="work__label">Portrait</span>
+                <span class="work__arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li class="work__item" data-work-img="https://picsum.photos/seed/work-03/1600/900">
+              <a class="work__row" href="#">
+                <span class="work__num">03<span class="work__slash">/</span></span>
+                <span class="work__label">Campaign</span>
+                <span class="work__arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li class="work__item" data-work-img="https://picsum.photos/seed/work-04/1600/900">
+              <a class="work__row" href="#">
+                <span class="work__num">04<span class="work__slash">/</span></span>
+                <span class="work__label">Studio</span>
+                <span class="work__arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="work__media" aria-hidden="true">
+        <div class="work__media-frame">
+          <img
+            class="work__media-img"
+            src="./assets/work-01-thumb.jpg"
+            alt=""
+            width="1280"
+            height="720"
+            loading="lazy"
+            decoding="async"
+            fetchpriority="low"
+          />
+        </div>
+      </div>
+    </section>
+
+    <div class="case-overlay" data-case-overlay hidden aria-hidden="true">
+      <div class="case-overlay__bar" role="banner">
+        <a class="case-overlay__brand" href="#hero" data-case-close>SUNSHITING®</a>
+        <span class="case-overlay__role">Creative director</span>
+        <div class="case-overlay__menu-wrap">
+          <button
+            type="button"
+            class="case-overlay__menu"
+            aria-expanded="false"
+            aria-controls="case-overlay-nav"
+            aria-label="Toggle menu"
+          >
+            Menu
+          </button>
+          <nav id="case-overlay-nav" class="case-overlay__nav" hidden aria-label="Section">
+            <a class="case-overlay__nav-link" href="#work" data-case-nav>Work</a>
+            <a class="case-overlay__nav-link" href="#hero" data-case-nav>Home</a>
+          </nav>
+        </div>
+      </div>
+      <div class="case-overlay__sheet" data-case-sheet>
+        <div class="case-overlay__scroll">
+          <div class="case-overlay__kicker-wrap">
+            <p class="case-overlay__kicker" aria-hidden="true">秀酷APP</p>
+          </div>
+          <div class="case-overlay__stack">
+            <img
+              class="case-overlay__slice"
+              src=""
+              alt=""
+              width="1024"
+              height="576"
+              loading="eager"
+              decoding="async"
+              fetchpriority="high"
+            />
+            <img
+              class="case-overlay__slice"
+              src=""
+              alt=""
+              width="1024"
+              height="576"
+              loading="eager"
+              decoding="async"
+              fetchpriority="auto"
+            />
+            <img
+              class="case-overlay__slice"
+              src=""
+              alt=""
+              width="1024"
+              height="576"
+              loading="eager"
+              decoding="async"
+              fetchpriority="auto"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./spray.js" defer></script>
+    <script src="./work.js" defer></script>
+    <script src="./case-overlay.js" defer></script>
+  </body>
+</html>
